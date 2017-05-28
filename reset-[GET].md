@@ -7,6 +7,15 @@ GET
 ## Resource URL
 https://api-nepgo.herokuapp.com/reset
 
+## Payload
+**URL query paramaters**
+<table>
+<tr>
+<td valign="top"><b>token</b><br><i>required</i></td>
+<td><b>token</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/reset?<b>token</b>=...</i></td>
+</tr>
+</table>
+
 ## Response
 <table>
 <tr>
