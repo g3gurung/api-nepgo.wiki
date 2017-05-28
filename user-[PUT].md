@@ -1,5 +1,5 @@
 ## Description
-This endpoint creates a new **user**.
+This endpoint updates a **user**.
 
 ## Method
 PUT
@@ -53,7 +53,7 @@ https://api-nepgo.herokuapp.com/user/:user_id
 <table>
 <tr>
 <td valign="top"><b>200</b><br><i>Success</i></td>
-<td>Returns the created user</td>
+<td>Returns the updated user</td>
 <td>
 <pre lang="javascript">
 {
