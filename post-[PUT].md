@@ -2,7 +2,7 @@
 This endpoint updates a **post**.
 
 ## Method
-POST
+PUT
 
 ## Resource URL
 https://api-nepgo.herokuapp.com/post/:post_id
