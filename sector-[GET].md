@@ -7,8 +7,6 @@ GET
 ## Resource URL
 https://api-nepgo.herokuapp.com/sector
 
-## Payload
-
 ## Response
 <table>
 <tr>
