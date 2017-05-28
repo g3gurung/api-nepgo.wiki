@@ -24,7 +24,6 @@ https://api-nepgo.herokuapp.com/post/:post_id/like
 <table>
 <tr>
 <td valign="top"><b>200</b><br><i>Success</i></td>
-<td>Returns the updated post</td>
 <td>
 <pre lang="javascript">
 {
