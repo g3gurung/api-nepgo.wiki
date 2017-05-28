@@ -47,23 +47,23 @@ https://api-nepgo.herokuapp.com/post
 <td>
 <pre lang="javascript">
 {
-        created: Date,
-	updated: Date,
-	title: String,
-	description: String,
-	sectors: [String],
-	images: [String],
-	user: Object,
-	starts_at: Date,
-	ends_at: Date,
-	comments: [Object],
-	likes: [Object],
-	roles: [String],
-	seen_by: [Object],
-	country: String,
-	city: String,
-	district: String,
-	approved: Boolean
+    created: Date,
+    updated: Date,
+    title: String,
+    description: String,
+    sectors: [String],
+    images: [String],
+    user: Object,
+    starts_at: Date,
+    ends_at: Date,
+    comments: [Object],
+    likes: [Object],
+    roles: [String],
+    seen_by: [Object],
+    country: String,
+    city: String,
+    district: String,
+    approved: Boolean
 }
 </pre>
 </td>
