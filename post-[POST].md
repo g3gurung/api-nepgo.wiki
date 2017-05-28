@@ -43,28 +43,27 @@ https://api-nepgo.herokuapp.com/post
 <table>
 <tr>
 <td valign="top"><b>200</b><br><i>Success</i></td>
-<td>Returns the created user</td>
+<td>Returns the created post</td>
 <td>
 <pre lang="javascript">
 {
-    created: Date,
-    updated: Date,
-    name: String,
-    role: String,
-    email: String,
-    phone: String,
-    country: String,
-    city: String,
-    postal: String,
-    address: String,
-    image: String,
-    sectors: [String],
-    experiences: [String],
-    profession: String,
-    skills: [String],
-    educations: [String],
-    locale: String,
-    extra_info: String
+        created: Date,
+	updated: Date,
+	title: String,
+	description: String,
+	sectors: [String],
+	images: [String],
+	user: Object,
+	starts_at: Date,
+	ends_at: Date,
+	comments: [Object],
+	likes: [Object],
+	roles: [String],
+	seen_by: [Object],
+	country: String,
+	city: String,
+	district: String,
+	approved: Boolean
 }
 </pre>
 </td>
