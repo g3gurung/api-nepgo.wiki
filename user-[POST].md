@@ -21,14 +21,29 @@ https://api-nepgo.herokuapp.com/user
 <tr>
 <td valign="top"><b>payload</b><br><i>required</i></td>
 <td>Payload must be a valid json.</td>
-<td> <pre lang="javascript">{
-    "name": string[required], 
-    "source_type": number[required], 
-    "hub_admin_ids":[string], 
-    "qa_ids": [string],
-    "junior_freelancer_ids": [string],
-    "senior_freelancer_ids": [string]
-}</pre></td>
+<td> <pre lang="javascript">
+{
+    name: String[required],
+    role: String,
+    email: String[required],
+    phone: String,
+    country: String,
+    city: String,
+    postal: String,
+    address: String,
+    image: String,
+    sectors: [String],
+    experiences: [String],
+    profession: String,
+    skills: [String],
+    educations: [String],
+    locale: String,
+    extra_info: String,
+
+    password: String[required],
+    confirm_password: String[required, must match the password above]
+}
+</pre></td>
 </tr>
 </table>
 
@@ -40,24 +55,25 @@ https://api-nepgo.herokuapp.com/user
 <td>Returns the created hub</td>
 <td>
 <pre lang="javascript">
-{  
-   "id":string,
-   "name":string,
-   "source_type":number,
-   "hub_admin_ids":[  
-      string
-   ],
-   "qa_ids":[  
-      string
-   ],
-   "junior_freelancer_ids":[  
-      string
-   ],
-   "senior_freelancer_ids":[  
-      string
-   ],
-   "created_at":timestamp,
-   "updated_at":timestamp
+{
+    created: Date,
+    updated: Date,
+    name: String,
+    role: String,
+    email: String,
+    phone: String,
+    country: String,
+    city: String,
+    postal: String,
+    address: String,
+    image: String,
+    sectors: [String],
+    experiences: [String],
+    profession: String,
+    skills: [String],
+    educations: [String],
+    locale: String,
+    extra_info: String
 }
 </pre>
 </td>
