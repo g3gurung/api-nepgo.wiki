@@ -8,13 +8,6 @@ POST
 https://api-nepgo.herokuapp.com/user
 
 ## Payload
-**URL query paramaters**
-<table>
-<tr>
-<td valign="top"><b>token</b><br><i>required</i></td>
-<td><b>token</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>token</b>=...</i></td>
-</tr>
-</table>
 
 **Body _application/json_**
 <table>
