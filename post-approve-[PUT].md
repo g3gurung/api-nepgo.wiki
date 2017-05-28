@@ -1,5 +1,5 @@
 ## Description
-This endpoint approves a **post**.
+This endpoint approves a **post**. Only accessible to moderators and admins.
 
 ## Method
 PUT
