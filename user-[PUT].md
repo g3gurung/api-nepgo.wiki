@@ -53,7 +53,7 @@ https://api-nepgo.herokuapp.com/user/:user_id
 <table>
 <tr>
 <td valign="top"><b>200</b><br><i>Success</i></td>
-<td>Returns the created hub</td>
+<td>Returns the created user</td>
 <td>
 <pre lang="javascript">
 {
