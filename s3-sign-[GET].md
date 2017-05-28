@@ -12,7 +12,7 @@ https://api-nepgo.herokuapp.com/sign-s3
 <table>
 <tr>
 <td valign="top"><b>token</b><br><i>optional</i></td>
-<td><b>token</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>token</b>=...&file-type=...</i></td>
+<td><b>token</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/sign-s3?<b>token</b>=...&file-type=...</i></td>
 </tr>
 <tr>
 <td valign="top"><b>x-access-token</b><br><i>optional</i></td>
@@ -20,7 +20,7 @@ https://api-nepgo.herokuapp.com/sign-s3
 </tr>
 <tr>
 <td valign="top"><b>file-type</b><br><i>optional</i></td>
-<td><b>file-type</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?token=...&<b>file-type</b>=...</i></td>
+<td><b>file-type</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/sign-s3?token=...&<b>file-type</b>=...</i></td>
 </tr>
 </table>
 
