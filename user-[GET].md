@@ -16,7 +16,7 @@ https://api-nepgo.herokuapp.com/user
 </tr>
 <tr>
 <td valign="top"><b>x-access-token</b><br><i>required</i></td>
-<td><b>x-access-token</b>to access the endpoint passed as request header</td>
+<td><b>x-access-token</b> to access the endpoint passed as request header</td>
 </tr>
 </table>
 
