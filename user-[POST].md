@@ -39,7 +39,6 @@ https://api-nepgo.herokuapp.com/user
     educations: [String],
     locale: String,
     extra_info: String,
-
     password: String[required],
     confirm_password: String[required, must match the password above]
 }
