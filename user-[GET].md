@@ -27,7 +27,6 @@ https://api-nepgo.herokuapp.com/user
 <td>Fetches list or array of user</td>
 <td>
 <pre lang="javascript">
-
 {
     created: Date,
     updated: Date,
