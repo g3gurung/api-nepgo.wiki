@@ -16,7 +16,7 @@ https://api-nepgo.herokuapp.com/user/:user_id
 </tr>
 <tr>
 <td valign="top"><b>user_id</b><br><i>required</i></td>
-<td><b>user_id</b> to access the endpoint passed as a path param<br><br><i>Example: https://api-nepgo.herokuapp.com/user/<b>xyz</b>?token=...</i></td>
+<td><b>user_id</b> to access the endpoint passed as a path param<br><br><i>Example: https://api-nepgo.herokuapp.com/user/<b>user_id</b>?token=...</i></td>
 </tr>
 </table>
 
