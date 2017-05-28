@@ -28,24 +28,7 @@ https://api-nepgo.herokuapp.com/user/:user_id
 <td>
 <pre lang="javascript">
 {
-    created: Date,
-    updated: Date,
-    name: String,
-    role: String,
-    email: String,
-    phone: String,
-    country: String,
-    city: String,
-    postal: String,
-    address: String,
-    image: String,
-    sectors: [String],
-    experiences: [String],
-    profession: String,
-    skills: [String],
-    educations: [String],
-    locale: String,
-    extra_info: String
+    status: "200 OK"
 }
 </pre>
 </td>
