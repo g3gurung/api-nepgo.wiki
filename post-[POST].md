@@ -30,7 +30,7 @@ https://api-nepgo.herokuapp.com/post
     video: String,
     starts_at: Date,
     ends_at: Date,
-    roles: [String],
+    roles: [String][required],
     country: String,
     city: String,
     district: String
