@@ -29,12 +29,12 @@ https://api-nepgo.herokuapp.com/post/:post_id
 {
     title: String,
     description: String,
-    sectors: [String],
+    sector: String,
     images: [String],
     video: String,
     starts_at: Date,
     ends_at: Date,
-    roles: [String],
+    role: String,
     country: String,
     city: String,
     district: String
