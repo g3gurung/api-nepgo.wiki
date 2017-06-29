@@ -25,12 +25,12 @@ https://api-nepgo.herokuapp.com/post
 {
     title: String,
     description: String[required],
-    sectors: [String][required],
+    sector: String[required],
     images: [String],
     video: String,
     starts_at: Date,
     ends_at: Date,
-    roles: [String][required],
+    role: String[required],
     country: String,
     city: String,
     district: String
