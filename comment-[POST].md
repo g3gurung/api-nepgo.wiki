@@ -27,7 +27,8 @@ https://api-nepgo.herokuapp.com/post/:post_id/comment
 <td>Payload must be a valid json.</td>
 <td> <pre lang="javascript">
 {
-    text: String[required]
+    text: String[required],
+    role: String[required]
 }
 </pre></td>
 </tr>
