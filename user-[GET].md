@@ -20,7 +20,7 @@ https://api-nepgo.herokuapp.com/user
 </tr>
 <tr>
 <td valign="top"><b>ids</b><br><i>optional</i></td>
-<td><b>ids</b> pass this is a query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>ids=[String,String....]</b>&token=...</i></td>
+<td><b>ids</b> pass this is a query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>ids=String,String,....</b>&token=...</i></td>
 </tr>
 <tr>
 <td valign="top"><b>role</b><br><i>optional</i></td>
