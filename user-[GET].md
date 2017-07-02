@@ -18,6 +18,34 @@ https://api-nepgo.herokuapp.com/user
 <td valign="top"><b>x-access-token</b><br><i>optional</i></td>
 <td><b>x-access-token</b> to access the endpoint passed as request header</td>
 </tr>
+<tr>
+<td valign="top"><b>ids</b><br><i>optional</i></td>
+<td><b>ids</b> pass this is a query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>ids=[String,String....]</b>&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>role</b><br><i>optional</i></td>
+<td><b>role</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>role</b>=...&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>sector</b><br><i>optional</i></td>
+<td><b>sector</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>sector</b>=...&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>country</b><br><i>optional</i></td>
+<td><b>country</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>country</b>=...&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>city</b><br><i>optional</i></td>
+<td><b>city</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>city</b>=...&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>district</b><br><i>optional</i></td>
+<td><b>district</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>district</b>=...&token=...</i></td>
+</tr>
+<tr>
+<td valign="top"><b>email</b><br><i>optional</i></td>
+<td><b>email</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>email</b>=...&token=...</i></td>
+</tr>
 </table>
 
 ## Response
