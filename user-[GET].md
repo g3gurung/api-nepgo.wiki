@@ -46,6 +46,10 @@ https://api-nepgo.herokuapp.com/user
 <td valign="top"><b>email</b><br><i>optional</i></td>
 <td><b>email</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>email</b>=...&token=...</i></td>
 </tr>
+<tr>
+<td valign="top"><b>skills</b><br><i>optional</i></td>
+<td><b>skills</b> to access the endpoint passed as query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>skills</b>=...&token=...</i></td>
+</tr>
 </table>
 
 ## Response
