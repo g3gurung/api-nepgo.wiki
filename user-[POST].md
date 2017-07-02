@@ -17,7 +17,7 @@ https://api-nepgo.herokuapp.com/user
 <td> <pre lang="javascript">
 {
     name: String[required],
-    role: String,
+    roles: [String],
     email: String[required],
     phone: String,
     country: String,
@@ -51,7 +51,7 @@ https://api-nepgo.herokuapp.com/user
     created: Date,
     updated: Date,
     name: String,
-    role: String,
+    roles: [String],
     email: String,
     phone: String,
     country: String,
