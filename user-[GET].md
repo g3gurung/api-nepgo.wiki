@@ -19,8 +19,8 @@ https://api-nepgo.herokuapp.com/user
 <td><b>x-access-token</b> to access the endpoint passed as request header</td>
 </tr>
 <tr>
-<td valign="top"><b>ids</b><br><i>optional</i></td>
-<td><b>ids</b> pass this is a query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>ids=String,String,....</b>&token=...</i></td>
+<td valign="top"><b>id</b><br><i>optional</i></td>
+<td><b>id</b> pass this is a query string<br><br><i>Example: https://api-nepgo.herokuapp.com/user?<b>id=String</b>&token=...</i></td>
 </tr>
 <tr>
 <td valign="top"><b>role</b><br><i>optional</i></td>
